@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Malaria symptom screening"
+            android:textColor="#173B32"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Offline demonstration only. This model was trained on synthetic data and is not clinically validated."
+            android:textColor="#455C55"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Age (years)"
+            android:textColor="#173B32"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/ageInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="For example, 30"
+            android:inputType="number"
+            android:maxLength="3"
+            android:singleLine="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Temperature (°C)"
+            android:textColor="#173B32"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/feverInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="For example, 38.2"
+            android:inputType="numberDecimal"
+            android:maxLength="5"
+            android:singleLine="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Symptoms"
+            android:textColor="#173B32"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/headacheInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Headache" />
+
+        <CheckBox
+            android:id="@+id/fatigueInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fatigue" />
+
+        <CheckBox
+            android:id="@+id/chillsInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chills" />
+
+        <Button
+            android:id="@+id/diagnoseButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:enabled="false"
+            android:text="Diagnose" />
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:accessibilityLiveRegion="polite"
+            android:text="Enter your details to get a screening estimate."
+            android:textColor="#173B32"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="This is not medical advice, see a doctor. A negative result does not rule out malaria. Seek medical care promptly if you are concerned or symptoms worsen."
+            android:textColor="#455C55"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
